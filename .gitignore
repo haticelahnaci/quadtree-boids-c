@@ -1,0 +1,13 @@
+# Compiled binaries and build artifacts
+*.exe
+*.o
+build/
+boids
+bench
+run_tests
+tests_asan
+bench_asan
+test_output.txt
+
+# Third-party dependency
+raylib/
